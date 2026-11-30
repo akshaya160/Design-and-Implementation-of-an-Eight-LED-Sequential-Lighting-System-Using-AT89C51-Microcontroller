@@ -62,6 +62,10 @@ Create the AT89C51 circuit. Connect eight LEDs to Port 2. Add 330 Ω resistors i
 
 Eight-LED-Sequential-Lighting/ │ ├── README.md │ ├── src/ │ └── led_sequence.c │ ├── hex/ │ └── led_sequence.hex │ ├── simulation/ │ └── led_sequence.pdsprj │ └── images/ ├── circuit.png └── simulation.png
 
+## Output
+<img width="2413" height="1357" alt="image" src="https://github.com/user-attachments/assets/3f24a117-52a5-49bf-849b-922a4a561cd9" />
+
+
 ## Result
 
 The eight-LED sequential lighting system using the AT89C51 microcontroller** was successfully designed and implemented. The eight LEDs connected to Port 2 of the AT89C51 glowed **sequentially from LED1 to LED8 with a predefined time delay. The sequence was repeated continuously, producing a running-light effect.Thus, the required sequential LED lighting operation was successfully achieved and verified through simulation.
