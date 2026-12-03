@@ -63,7 +63,7 @@ Create the AT89C51 circuit. Connect eight LEDs to Port 2. Add 330 Ω resistors i
 Eight-LED-Sequential-Lighting/ │ ├── README.md │ ├── src/ │ └── led_sequence.c │ ├── hex/ │ └── led_sequence.hex │ ├── simulation/ │ └── led_sequence.pdsprj │ └── images/ ├── circuit.png └── simulation.png
 
 ## Output
-<img width="2413" height="1357" alt="image" src="https://github.com/user-attachments/assets/3f24a117-52a5-49bf-849b-922a4a561cd9" />
+ <img width="979" height="972" alt="image" src="https://github.com/user-attachments/assets/995d390e-4aa4-4168-9c38-986653371a85" />
 
 
 ## Result
